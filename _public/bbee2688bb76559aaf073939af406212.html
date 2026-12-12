@@ -717,32 +717,26 @@ dl.xr-attrs {
   filter: none;
   stroke-width: 0;
 }
-</style><pre class='xr-text-repr-fallback'>&lt;xarray.Dataset&gt; Size: 112MB
-Dimensions:      (time: 1730, lat: 90, lon: 180, nv: 2)
+</style><pre class='xr-text-repr-fallback'>&lt;xarray.Dataset&gt; Size: 131kB
+Dimensions:      (lat: 90, lon: 180)
 Coordinates:
-  * time         (time) datetime64[ns] 14kB 1880-01-15 1880-02-15 ... 2024-02-15
   * lat          (lat) float32 360B -89.0 -87.0 -85.0 -83.0 ... 85.0 87.0 89.0
   * lon          (lon) float32 720B 1.0 3.0 5.0 7.0 ... 353.0 355.0 357.0 359.0
-Dimensions without coordinates: nv
 Data variables:
-    tempanomaly  (time, lat, lon) float32 112MB dask.array&lt;chunksize=(1730, 90, 180), meta=np.ndarray&gt;
-    time_bnds    (time, nv) datetime64[ns] 28kB dask.array&lt;chunksize=(1730, 2), meta=np.ndarray&gt;
+    tempanomaly  (lat, lon) float64 130kB 1.407 1.407 1.407 ... 5.587 5.587
 Attributes:
     Conventions:  CF-1.6
     history:      Created 2024-03-08 11:37:27 by SBBX_to_nc 2.0 - ILAND=1200,...
     institution:  NASA Goddard Institute for Space Studies
     source:       http://data.giss.nasa.gov/gistemp/
-    title:        GISTEMP Surface Temperature Analysis</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-70a957de-4c3a-4638-8e78-84c2fc05bf85' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-70a957de-4c3a-4638-8e78-84c2fc05bf85' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>time</span>: 1730</li><li><span class='xr-has-index'>lat</span>: 90</li><li><span class='xr-has-index'>lon</span>: 180</li><li><span>nv</span>: 2</li></ul></div></li><li class='xr-section-item'><input id='section-d8273f64-10bb-4231-82a1-a8f1932c9e84' class='xr-section-summary-in' type='checkbox' checked /><label for='section-d8273f64-10bb-4231-82a1-a8f1932c9e84' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(3)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-b70cce4a-974d-4e38-9ed3-a457c1629f3e' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-b70cce4a-974d-4e38-9ed3-a457c1629f3e' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-86aeac94-a789-466e-93d2-00a89ef9bff9' class='xr-all-data-in' type='checkbox'><label for='data-all-86aeac94-a789-466e-93d2-00a89ef9bff9' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>time</span></div><div class='xr-var-dims'>(time)</div><div class='xr-var-dtype'>datetime64[ns]</div><div class='xr-var-preview xr-preview'>1880-01-15 ... 2024-02-15</div><input id='attrs-de01689c-edcb-44c5-af53-dff686c6990c' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-de01689c-edcb-44c5-af53-dff686c6990c' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-7ade62dc-2938-473e-8f3c-22d6b705f1ad' class='xr-var-data-in' type='checkbox'><label for='data-7ade62dc-2938-473e-8f3c-22d6b705f1ad' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>bounds</span></dt><dd>time_bnds</dd><dt><span>long_name</span></dt><dd>time</dd></dl></div><div class='xr-var-data'><pre>array([&#x27;1880-01-15T00:00:00.000000000&#x27;, &#x27;1880-02-15T00:00:00.000000000&#x27;,
-       &#x27;1880-03-15T00:00:00.000000000&#x27;, ..., &#x27;2023-12-15T00:00:00.000000000&#x27;,
-       &#x27;2024-01-15T00:00:00.000000000&#x27;, &#x27;2024-02-15T00:00:00.000000000&#x27;],
-      shape=(1730,), dtype=&#x27;datetime64[ns]&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lat</span></div><div class='xr-var-dims'>(lat)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>-89.0 -87.0 -85.0 ... 87.0 89.0</div><input id='attrs-74fa86b8-4666-435c-95bd-6a2ad6caa5fa' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-74fa86b8-4666-435c-95bd-6a2ad6caa5fa' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-415f83f8-683c-4a19-8509-991fe7e59dcd' class='xr-var-data-in' type='checkbox'><label for='data-415f83f8-683c-4a19-8509-991fe7e59dcd' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>long_name</span></dt><dd>Latitude</dd><dt><span>standard_name</span></dt><dd>latitude</dd><dt><span>units</span></dt><dd>degrees_north</dd></dl></div><div class='xr-var-data'><pre>array([-89., -87., -85., -83., -81., -79., -77., -75., -73., -71., -69., -67.,
+    title:        GISTEMP Surface Temperature Analysis</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-7674eb14-014c-4b5b-b078-274159da9536' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-7674eb14-014c-4b5b-b078-274159da9536' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>lat</span>: 90</li><li><span class='xr-has-index'>lon</span>: 180</li></ul></div></li><li class='xr-section-item'><input id='section-8070308d-c76d-431e-8c42-f18c8332a6f2' class='xr-section-summary-in' type='checkbox' checked /><label for='section-8070308d-c76d-431e-8c42-f18c8332a6f2' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(2)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-d36f6916-2e80-4608-a633-ee84e5fcca5e' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-d36f6916-2e80-4608-a633-ee84e5fcca5e' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-cfc83219-820a-4709-b3a3-c28b4f2a5bab' class='xr-all-data-in' type='checkbox'><label for='data-all-cfc83219-820a-4709-b3a3-c28b4f2a5bab' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lat</span></div><div class='xr-var-dims'>(lat)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>-89.0 -87.0 -85.0 ... 87.0 89.0</div><input id='attrs-14ce0bca-852a-49b8-86f4-e2f21295b1b8' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-14ce0bca-852a-49b8-86f4-e2f21295b1b8' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-c768a790-1b22-4986-9bd6-6b806631eaad' class='xr-var-data-in' type='checkbox'><label for='data-c768a790-1b22-4986-9bd6-6b806631eaad' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>long_name</span></dt><dd>Latitude</dd><dt><span>standard_name</span></dt><dd>latitude</dd><dt><span>units</span></dt><dd>degrees_north</dd></dl></div><div class='xr-var-data'><pre>array([-89., -87., -85., -83., -81., -79., -77., -75., -73., -71., -69., -67.,
        -65., -63., -61., -59., -57., -55., -53., -51., -49., -47., -45., -43.,
        -41., -39., -37., -35., -33., -31., -29., -27., -25., -23., -21., -19.,
        -17., -15., -13., -11.,  -9.,  -7.,  -5.,  -3.,  -1.,   1.,   3.,   5.,
          7.,   9.,  11.,  13.,  15.,  17.,  19.,  21.,  23.,  25.,  27.,  29.,
         31.,  33.,  35.,  37.,  39.,  41.,  43.,  45.,  47.,  49.,  51.,  53.,
         55.,  57.,  59.,  61.,  63.,  65.,  67.,  69.,  71.,  73.,  75.,  77.,
-        79.,  81.,  83.,  85.,  87.,  89.], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lon</span></div><div class='xr-var-dims'>(lon)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>1.0 3.0 5.0 ... 355.0 357.0 359.0</div><input id='attrs-e1be3c62-049b-4c23-878c-bd606b58da97' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-e1be3c62-049b-4c23-878c-bd606b58da97' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-b26b4210-49cd-4117-a24b-e22334b1e939' class='xr-var-data-in' type='checkbox'><label for='data-b26b4210-49cd-4117-a24b-e22334b1e939' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>long_name</span></dt><dd>Longitude</dd><dt><span>standard_name</span></dt><dd>longitude</dd><dt><span>units</span></dt><dd>degrees_east</dd></dl></div><div class='xr-var-data'><pre>array([  1.,   3.,   5.,   7.,   9.,  11.,  13.,  15.,  17.,  19.,  21.,  23.,
+        79.,  81.,  83.,  85.,  87.,  89.], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lon</span></div><div class='xr-var-dims'>(lon)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>1.0 3.0 5.0 ... 355.0 357.0 359.0</div><input id='attrs-2d58fde3-f77e-4c98-862d-b04d6c1d1b23' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-2d58fde3-f77e-4c98-862d-b04d6c1d1b23' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-a36b426c-ad07-4644-966c-e6cfe10766bb' class='xr-var-data-in' type='checkbox'><label for='data-a36b426c-ad07-4644-966c-e6cfe10766bb' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>long_name</span></dt><dd>Longitude</dd><dt><span>standard_name</span></dt><dd>longitude</dd><dt><span>units</span></dt><dd>degrees_east</dd></dl></div><div class='xr-var-data'><pre>array([  1.,   3.,   5.,   7.,   9.,  11.,  13.,  15.,  17.,  19.,  21.,  23.,
         25.,  27.,  29.,  31.,  33.,  35.,  37.,  39.,  41.,  43.,  45.,  47.,
         49.,  51.,  53.,  55.,  57.,  59.,  61.,  63.,  65.,  67.,  69.,  71.,
         73.,  75.,  77.,  79.,  81.,  83.,  85.,  87.,  89.,  91.,  93.,  95.,
@@ -757,137 +751,16 @@ Attributes:
        289., 291., 293., 295., 297., 299., 301., 303., 305., 307., 309., 311.,
        313., 315., 317., 319., 321., 323., 325., 327., 329., 331., 333., 335.,
        337., 339., 341., 343., 345., 347., 349., 351., 353., 355., 357., 359.],
-      dtype=float32)</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-4988c822-8557-4729-b098-5a7a85b05c1a' class='xr-section-summary-in' type='checkbox' checked /><label for='section-4988c822-8557-4729-b098-5a7a85b05c1a' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(2)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-37a6a0b0-190f-4eab-9ce2-bfb76b04177c' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-37a6a0b0-190f-4eab-9ce2-bfb76b04177c' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-d9691eb9-349b-46a0-8faa-5a79c68ba564' class='xr-all-data-in' type='checkbox'><label for='data-all-d9691eb9-349b-46a0-8faa-5a79c68ba564' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>tempanomaly</span></div><div class='xr-var-dims'>(time, lat, lon)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>dask.array&lt;chunksize=(1730, 90, 180), meta=np.ndarray&gt;</div><input id='attrs-70652527-a387-4302-8860-1af55f09bdbc' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-70652527-a387-4302-8860-1af55f09bdbc' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-3fac2721-98fa-44ec-8fda-f23d8fe734c7' class='xr-var-data-in' type='checkbox'><label for='data-3fac2721-98fa-44ec-8fda-f23d8fe734c7' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>cell_methods</span></dt><dd>time: mean</dd><dt><span>long_name</span></dt><dd>Surface temperature anomaly</dd><dt><span>units</span></dt><dd>K</dd></dl></div><div class='xr-var-data'><table>
-    <tr>
-        <td>
-            <table style="border-collapse: collapse;">
-                <thead>
-                    <tr>
-                        <td> </td>
-                        <th> Array </th>
-                        <th> Chunk </th>
-                    </tr>
-                </thead>
-                <tbody>
-                    
-                    <tr>
-                        <th> Bytes </th>
-                        <td> 106.91 MiB </td>
-                        <td> 106.91 MiB </td>
-                    </tr>
-                    
-                    <tr>
-                        <th> Shape </th>
-                        <td> (1730, 90, 180) </td>
-                        <td> (1730, 90, 180) </td>
-                    </tr>
-                    <tr>
-                        <th> Dask graph </th>
-                        <td colspan="2"> 1 chunks in 3 graph layers </td>
-                    </tr>
-                    <tr>
-                        <th> Data type </th>
-                        <td colspan="2"> float32 numpy.ndarray </td>
-                    </tr>
-                </tbody>
-            </table>
-        </td>
-        <td>
-        <svg width="169" height="155" style="stroke:rgb(0,0,0);stroke-width:1" >
-
-  <!-- Horizontal lines -->
-  <line x1="10" y1="0" x2="80" y2="70" style="stroke-width:2" />
-  <line x1="10" y1="34" x2="80" y2="105" style="stroke-width:2" />
-
-  <!-- Vertical lines -->
-  <line x1="10" y1="0" x2="10" y2="34" style="stroke-width:2" />
-  <line x1="80" y1="70" x2="80" y2="105" style="stroke-width:2" />
-
-  <!-- Colored Rectangle -->
-  <polygon points="10.0,0.0 80.58823529411765,70.58823529411765 80.58823529411765,105.33197019842034 10.0,34.743734904302684" style="fill:#ECB172A0;stroke-width:0"/>
-
-  <!-- Horizontal lines -->
-  <line x1="10" y1="0" x2="48" y2="0" style="stroke-width:2" />
-  <line x1="80" y1="70" x2="119" y2="70" style="stroke-width:2" />
-
-  <!-- Vertical lines -->
-  <line x1="10" y1="0" x2="80" y2="70" style="stroke-width:2" />
-  <line x1="48" y1="0" x2="119" y2="70" style="stroke-width:2" />
-
-  <!-- Colored Rectangle -->
-  <polygon points="10.0,0.0 48.81551384826806,0.0 119.40374914238572,70.58823529411765 80.58823529411765,70.58823529411765" style="fill:#ECB172A0;stroke-width:0"/>
-
-  <!-- Horizontal lines -->
-  <line x1="80" y1="70" x2="119" y2="70" style="stroke-width:2" />
-  <line x1="80" y1="105" x2="119" y2="105" style="stroke-width:2" />
-
-  <!-- Vertical lines -->
-  <line x1="80" y1="70" x2="80" y2="105" style="stroke-width:2" />
-  <line x1="119" y1="70" x2="119" y2="105" style="stroke-width:2" />
-
-  <!-- Colored Rectangle -->
-  <polygon points="80.58823529411765,70.58823529411765 119.40374914238572,70.58823529411765 119.40374914238572,105.33197019842034 80.58823529411765,105.33197019842034" style="fill:#ECB172A0;stroke-width:0"/>
-
-  <!-- Text -->
-  <text x="99.99599221825169" y="125.33197019842034" font-size="1.0rem" font-weight="100" text-anchor="middle" >180</text>
-  <text x="139.40374914238572" y="87.960102746269" font-size="1.0rem" font-weight="100" text-anchor="middle" transform="rotate(0,139.40374914238572,87.960102746269)">90</text>
-  <text x="35.294117647058826" y="90.03785255136151" font-size="1.0rem" font-weight="100" text-anchor="middle" transform="rotate(45,35.294117647058826,90.03785255136151)">1730</text>
-</svg>
-        </td>
-    </tr>
-</table></div></li><li class='xr-var-item'><div class='xr-var-name'><span>time_bnds</span></div><div class='xr-var-dims'>(time, nv)</div><div class='xr-var-dtype'>datetime64[ns]</div><div class='xr-var-preview xr-preview'>dask.array&lt;chunksize=(1730, 2), meta=np.ndarray&gt;</div><input id='attrs-dea12d0f-3f7e-46b2-939e-0c10c5f67d89' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-dea12d0f-3f7e-46b2-939e-0c10c5f67d89' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-0d627f06-7f5b-4eeb-b4e5-b33ed7e5cc3e' class='xr-var-data-in' type='checkbox'><label for='data-0d627f06-7f5b-4eeb-b4e5-b33ed7e5cc3e' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><table>
-    <tr>
-        <td>
-            <table style="border-collapse: collapse;">
-                <thead>
-                    <tr>
-                        <td> </td>
-                        <th> Array </th>
-                        <th> Chunk </th>
-                    </tr>
-                </thead>
-                <tbody>
-                    
-                    <tr>
-                        <th> Bytes </th>
-                        <td> 27.03 kiB </td>
-                        <td> 27.03 kiB </td>
-                    </tr>
-                    
-                    <tr>
-                        <th> Shape </th>
-                        <td> (1730, 2) </td>
-                        <td> (1730, 2) </td>
-                    </tr>
-                    <tr>
-                        <th> Dask graph </th>
-                        <td colspan="2"> 1 chunks in 2 graph layers </td>
-                    </tr>
-                    <tr>
-                        <th> Data type </th>
-                        <td colspan="2"> datetime64[ns] numpy.ndarray </td>
-                    </tr>
-                </tbody>
-            </table>
-        </td>
-        <td>
-        <svg width="75" height="170" style="stroke:rgb(0,0,0);stroke-width:1" >
-
-  <!-- Horizontal lines -->
-  <line x1="0" y1="0" x2="25" y2="0" style="stroke-width:2" />
-  <line x1="0" y1="120" x2="25" y2="120" style="stroke-width:2" />
-
-  <!-- Vertical lines -->
-  <line x1="0" y1="0" x2="0" y2="120" style="stroke-width:2" />
-  <line x1="25" y1="0" x2="25" y2="120" style="stroke-width:2" />
-
-  <!-- Colored Rectangle -->
-  <polygon points="0.0,0.0 25.412616514582485,0.0 25.412616514582485,120.0 0.0,120.0" style="fill:#ECB172A0;stroke-width:0"/>
-
-  <!-- Text -->
-  <text x="12.706308257291242" y="140.0" font-size="1.0rem" font-weight="100" text-anchor="middle" >2</text>
-  <text x="45.41261651458248" y="60.0" font-size="1.0rem" font-weight="100" text-anchor="middle" transform="rotate(-90,45.41261651458248,60.0)">1730</text>
-</svg>
-        </td>
-    </tr>
-</table></div></li></ul></div></li><li class='xr-section-item'><input id='section-3ce78c1e-dc81-4242-92fe-8f8ec961f4ad' class='xr-section-summary-in' type='checkbox' checked /><label for='section-3ce78c1e-dc81-4242-92fe-8f8ec961f4ad' class='xr-section-summary' title='Expand/collapse section'>Attributes: <span>(5)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><dl class='xr-attrs'><dt><span>Conventions</span></dt><dd>CF-1.6</dd><dt><span>history</span></dt><dd>Created 2024-03-08 11:37:27 by SBBX_to_nc 2.0 - ILAND=1200, IOCEAN=NCDC/ER5, Base: 1951-1980</dd><dt><span>institution</span></dt><dd>NASA Goddard Institute for Space Studies</dd><dt><span>source</span></dt><dd>http://data.giss.nasa.gov/gistemp/</dd><dt><span>title</span></dt><dd>GISTEMP Surface Temperature Analysis</dd></dl></div></li></ul></div></div>
+      dtype=float32)</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-18364b26-97ee-4aac-b8d7-4f16db825034' class='xr-section-summary-in' type='checkbox' checked /><label for='section-18364b26-97ee-4aac-b8d7-4f16db825034' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(1)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-db548aa4-1f7c-4aff-b9ac-f56e40314f0a' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-db548aa4-1f7c-4aff-b9ac-f56e40314f0a' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-f3b106cc-126a-4155-9bfa-c91833274859' class='xr-all-data-in' type='checkbox'><label for='data-all-f3b106cc-126a-4155-9bfa-c91833274859' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>tempanomaly</span></div><div class='xr-var-dims'>(lat, lon)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>1.407 1.407 1.407 ... 5.587 5.587</div><input id='attrs-a2cf9604-298d-49fc-99c5-b7fb02db983e' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-a2cf9604-298d-49fc-99c5-b7fb02db983e' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-86d89c40-9296-4416-a3f6-d119eac07326' class='xr-var-data-in' type='checkbox'><label for='data-86d89c40-9296-4416-a3f6-d119eac07326' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>cell_methods</span></dt><dd>time: mean</dd><dt><span>long_name</span></dt><dd>Surface temperature anomaly</dd><dt><span>units</span></dt><dd>K</dd></dl></div><div class='xr-var-data'><pre>array([[1.40701298, 1.40701298, 1.40701298, ..., 1.40701298, 1.40701298,
+        1.40701298],
+       [1.40701298, 1.40701298, 1.40701298, ..., 1.40701298, 1.40701298,
+        1.40701298],
+       [1.40701298, 1.40701298, 1.40701298, ..., 1.40701298, 1.40701298,
+        1.40701298],
+       ...,
+       [5.58675319, 5.58675319, 5.58675319, ..., 5.58675319, 5.58675319,
+        5.58675319],
+       [5.58675319, 5.58675319, 5.58675319, ..., 5.58675319, 5.58675319,
+        5.58675319],
+       [5.58675319, 5.58675319, 5.58675319, ..., 5.58675319, 5.58675319,
+        5.58675319]], shape=(90, 180))</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-b077343b-3489-42ee-a823-22f9cb11da09' class='xr-section-summary-in' type='checkbox' checked /><label for='section-b077343b-3489-42ee-a823-22f9cb11da09' class='xr-section-summary' title='Expand/collapse section'>Attributes: <span>(5)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><dl class='xr-attrs'><dt><span>Conventions</span></dt><dd>CF-1.6</dd><dt><span>history</span></dt><dd>Created 2024-03-08 11:37:27 by SBBX_to_nc 2.0 - ILAND=1200, IOCEAN=NCDC/ER5, Base: 1951-1980</dd><dt><span>institution</span></dt><dd>NASA Goddard Institute for Space Studies</dd><dt><span>source</span></dt><dd>http://data.giss.nasa.gov/gistemp/</dd><dt><span>title</span></dt><dd>GISTEMP Surface Temperature Analysis</dd></dl></div></li></ul></div></div>
