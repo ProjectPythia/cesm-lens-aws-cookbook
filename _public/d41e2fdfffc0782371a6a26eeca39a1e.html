@@ -717,86 +717,50 @@ dl.xr-attrs {
   filter: none;
   stroke-width: 0;
 }
-</style><pre class='xr-text-repr-fallback'>&lt;xarray.Dataset&gt; Size: 21MB
-Dimensions:    (time: 2063, nbnds: 2, lat: 36, lon: 72)
+</style><pre class='xr-text-repr-fallback'>&lt;xarray.Dataset&gt; Size: 131kB
+Dimensions:      (lat: 90, lon: 180)
 Coordinates:
-  * time       (time) datetime64[ns] 17kB 1850-01-01 1850-02-01 ... 2021-11-01
-  * lat        (lat) float32 144B 87.5 82.5 77.5 72.5 ... -77.5 -82.5 -87.5
-  * lon        (lon) float32 288B -177.5 -172.5 -167.5 ... 167.5 172.5 177.5
-Dimensions without coordinates: nbnds
+  * lat          (lat) float32 360B -89.0 -87.0 -85.0 -83.0 ... 85.0 87.0 89.0
+  * lon          (lon) float32 720B 1.0 3.0 5.0 7.0 ... 353.0 355.0 357.0 359.0
 Data variables:
-    time_bnds  (time, nbnds) datetime64[ns] 33kB 1850-01-01 ... 2021-11-30
-    air        (time, lat, lon) float32 21MB nan nan nan nan ... nan nan nan nan
+    tempanomaly  (lat, lon) float64 130kB 1.407 1.407 1.407 ... 5.587 5.587
 Attributes:
-    platform:                        Surface
-    title:                           HADCRUT4 Combined Air Temperature/SST An...
-    history:                         Originally created at NOAA/ESRL PSD by C...
-    Conventions:                     CF-1.0
-    Comment:                         This dataset supersedes V3
-    Source:                          Obtained from http://hadobs.metoffice.co...
-    version:                         4.2.0
-    References:                      https://www.psl.noaa.gov/data/gridded/da...
-    dataset_title:                   HadCRUT4
-    DODS_EXTRA.Unlimited_Dimension:  time</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-45fc781c-3911-4079-a847-383f290b9fd7' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-45fc781c-3911-4079-a847-383f290b9fd7' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>time</span>: 2063</li><li><span>nbnds</span>: 2</li><li><span class='xr-has-index'>lat</span>: 36</li><li><span class='xr-has-index'>lon</span>: 72</li></ul></div></li><li class='xr-section-item'><input id='section-231ccdb7-9f88-481b-a7d5-aa750dca7d05' class='xr-section-summary-in' type='checkbox' checked /><label for='section-231ccdb7-9f88-481b-a7d5-aa750dca7d05' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(3)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-265fd47e-569b-4491-86cd-090cf0ffc29a' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-265fd47e-569b-4491-86cd-090cf0ffc29a' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-8b4f5ed7-6b67-4278-9fb0-5acf4a532a98' class='xr-all-data-in' type='checkbox'><label for='data-all-8b4f5ed7-6b67-4278-9fb0-5acf4a532a98' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>time</span></div><div class='xr-var-dims'>(time)</div><div class='xr-var-dtype'>datetime64[ns]</div><div class='xr-var-preview xr-preview'>1850-01-01 ... 2021-11-01</div><input id='attrs-3bf3380e-8115-47c3-87b5-b028bc68faa0' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-3bf3380e-8115-47c3-87b5-b028bc68faa0' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-b7b1af29-1b88-48b1-a7c2-e25c80cea658' class='xr-var-data-in' type='checkbox'><label for='data-b7b1af29-1b88-48b1-a7c2-e25c80cea658' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>long_name</span></dt><dd>Time</dd><dt><span>delta_t</span></dt><dd>0000-01-00 00:00:00</dd><dt><span>avg_period</span></dt><dd>0000-01-00 00:00:00</dd><dt><span>standard_name</span></dt><dd>time</dd><dt><span>axis</span></dt><dd>T</dd><dt><span>coordinate_defines</span></dt><dd>start</dd><dt><span>bounds</span></dt><dd>time_bnds</dd><dt><span>actual_range</span></dt><dd>[18262. 81023.]</dd><dt><span>_ChunkSizes</span></dt><dd>1</dd></dl></div><div class='xr-var-data'><pre>array([&#x27;1850-01-01T00:00:00.000000000&#x27;, &#x27;1850-02-01T00:00:00.000000000&#x27;,
-       &#x27;1850-03-01T00:00:00.000000000&#x27;, ..., &#x27;2021-09-01T00:00:00.000000000&#x27;,
-       &#x27;2021-10-01T00:00:00.000000000&#x27;, &#x27;2021-11-01T00:00:00.000000000&#x27;],
-      shape=(2063,), dtype=&#x27;datetime64[ns]&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lat</span></div><div class='xr-var-dims'>(lat)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>87.5 82.5 77.5 ... -82.5 -87.5</div><input id='attrs-468ed333-31ef-4ef4-bb78-61255a9b6166' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-468ed333-31ef-4ef4-bb78-61255a9b6166' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-4f3e01b0-52f3-4b0e-8c88-b443ff965f07' class='xr-var-data-in' type='checkbox'><label for='data-4f3e01b0-52f3-4b0e-8c88-b443ff965f07' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>long_name</span></dt><dd>Latitude</dd><dt><span>units</span></dt><dd>degrees_north</dd><dt><span>actual_range</span></dt><dd>[ 87.5 -87.5]</dd><dt><span>axis</span></dt><dd>Y</dd><dt><span>coordinate_defines</span></dt><dd>point</dd><dt><span>standard_name</span></dt><dd>latitude</dd><dt><span>_ChunkSizes</span></dt><dd>36</dd></dl></div><div class='xr-var-data'><pre>array([ 87.5,  82.5,  77.5,  72.5,  67.5,  62.5,  57.5,  52.5,  47.5,  42.5,
-        37.5,  32.5,  27.5,  22.5,  17.5,  12.5,   7.5,   2.5,  -2.5,  -7.5,
-       -12.5, -17.5, -22.5, -27.5, -32.5, -37.5, -42.5, -47.5, -52.5, -57.5,
-       -62.5, -67.5, -72.5, -77.5, -82.5, -87.5], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lon</span></div><div class='xr-var-dims'>(lon)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>-177.5 -172.5 ... 172.5 177.5</div><input id='attrs-045f1681-5354-4c44-80cb-db31ec3e9830' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-045f1681-5354-4c44-80cb-db31ec3e9830' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-29489042-2cbc-43a4-a1a7-a6055200a36d' class='xr-var-data-in' type='checkbox'><label for='data-29489042-2cbc-43a4-a1a7-a6055200a36d' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>long_name</span></dt><dd>Longitude</dd><dt><span>units</span></dt><dd>degrees_east</dd><dt><span>actual_range</span></dt><dd>[-177.5  177.5]</dd><dt><span>axis</span></dt><dd>X</dd><dt><span>coordinate_defines</span></dt><dd>point</dd><dt><span>standard_name</span></dt><dd>longitude</dd><dt><span>_ChunkSizes</span></dt><dd>72</dd></dl></div><div class='xr-var-data'><pre>array([-177.5, -172.5, -167.5, -162.5, -157.5, -152.5, -147.5, -142.5, -137.5,
-       -132.5, -127.5, -122.5, -117.5, -112.5, -107.5, -102.5,  -97.5,  -92.5,
-        -87.5,  -82.5,  -77.5,  -72.5,  -67.5,  -62.5,  -57.5,  -52.5,  -47.5,
-        -42.5,  -37.5,  -32.5,  -27.5,  -22.5,  -17.5,  -12.5,   -7.5,   -2.5,
-          2.5,    7.5,   12.5,   17.5,   22.5,   27.5,   32.5,   37.5,   42.5,
-         47.5,   52.5,   57.5,   62.5,   67.5,   72.5,   77.5,   82.5,   87.5,
-         92.5,   97.5,  102.5,  107.5,  112.5,  117.5,  122.5,  127.5,  132.5,
-        137.5,  142.5,  147.5,  152.5,  157.5,  162.5,  167.5,  172.5,  177.5],
-      dtype=float32)</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-e170a746-90f1-4de8-a3a4-fd8a54a2a2b6' class='xr-section-summary-in' type='checkbox' checked /><label for='section-e170a746-90f1-4de8-a3a4-fd8a54a2a2b6' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(2)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-f692d5f9-381f-44dd-a60c-c79e1fecfbe7' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-f692d5f9-381f-44dd-a60c-c79e1fecfbe7' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-8bd00e54-d493-487b-a9df-ce6b0c88ed3b' class='xr-all-data-in' type='checkbox'><label for='data-all-8bd00e54-d493-487b-a9df-ce6b0c88ed3b' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>time_bnds</span></div><div class='xr-var-dims'>(time, nbnds)</div><div class='xr-var-dtype'>datetime64[ns]</div><div class='xr-var-preview xr-preview'>1850-01-01 ... 2021-11-30</div><input id='attrs-856a55f9-baff-4214-b8fa-037f9b9d926a' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-856a55f9-baff-4214-b8fa-037f9b9d926a' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-77c72aca-c3e0-41ef-9994-ae059446782d' class='xr-var-data-in' type='checkbox'><label for='data-77c72aca-c3e0-41ef-9994-ae059446782d' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>long_name</span></dt><dd>Time Boundaries</dd><dt><span>_ChunkSizes</span></dt><dd>[1 2]</dd></dl></div><div class='xr-var-data'><pre>array([[&#x27;1850-01-01T00:00:00.000000000&#x27;, &#x27;1850-01-31T00:00:00.000000000&#x27;],
-       [&#x27;1850-02-01T00:00:00.000000000&#x27;, &#x27;1850-02-28T00:00:00.000000000&#x27;],
-       [&#x27;1850-03-01T00:00:00.000000000&#x27;, &#x27;1850-03-31T00:00:00.000000000&#x27;],
+    Conventions:  CF-1.6
+    history:      Created 2024-03-08 11:37:27 by SBBX_to_nc 2.0 - ILAND=1200,...
+    institution:  NASA Goddard Institute for Space Studies
+    source:       http://data.giss.nasa.gov/gistemp/
+    title:        GISTEMP Surface Temperature Analysis</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-a7378c39-5732-40a4-99aa-9c12060710cb' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-a7378c39-5732-40a4-99aa-9c12060710cb' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>lat</span>: 90</li><li><span class='xr-has-index'>lon</span>: 180</li></ul></div></li><li class='xr-section-item'><input id='section-66bc78af-f02a-4bc5-b400-ba6c2b1bdaf5' class='xr-section-summary-in' type='checkbox' checked /><label for='section-66bc78af-f02a-4bc5-b400-ba6c2b1bdaf5' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(2)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-9840ef02-2ced-488e-b0f5-bf81c31ddbeb' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-9840ef02-2ced-488e-b0f5-bf81c31ddbeb' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-b69a4286-2247-4751-aee2-8545eb1c1b1f' class='xr-all-data-in' type='checkbox'><label for='data-all-b69a4286-2247-4751-aee2-8545eb1c1b1f' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lat</span></div><div class='xr-var-dims'>(lat)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>-89.0 -87.0 -85.0 ... 87.0 89.0</div><input id='attrs-77d06dc0-0ada-4993-9673-9d226f8d993d' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-77d06dc0-0ada-4993-9673-9d226f8d993d' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-16b6e976-530d-4356-9b5f-0acf64e6836a' class='xr-var-data-in' type='checkbox'><label for='data-16b6e976-530d-4356-9b5f-0acf64e6836a' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>long_name</span></dt><dd>Latitude</dd><dt><span>standard_name</span></dt><dd>latitude</dd><dt><span>units</span></dt><dd>degrees_north</dd></dl></div><div class='xr-var-data'><pre>array([-89., -87., -85., -83., -81., -79., -77., -75., -73., -71., -69., -67.,
+       -65., -63., -61., -59., -57., -55., -53., -51., -49., -47., -45., -43.,
+       -41., -39., -37., -35., -33., -31., -29., -27., -25., -23., -21., -19.,
+       -17., -15., -13., -11.,  -9.,  -7.,  -5.,  -3.,  -1.,   1.,   3.,   5.,
+         7.,   9.,  11.,  13.,  15.,  17.,  19.,  21.,  23.,  25.,  27.,  29.,
+        31.,  33.,  35.,  37.,  39.,  41.,  43.,  45.,  47.,  49.,  51.,  53.,
+        55.,  57.,  59.,  61.,  63.,  65.,  67.,  69.,  71.,  73.,  75.,  77.,
+        79.,  81.,  83.,  85.,  87.,  89.], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lon</span></div><div class='xr-var-dims'>(lon)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>1.0 3.0 5.0 ... 355.0 357.0 359.0</div><input id='attrs-8e433327-5a15-49d5-a26b-0d2f6af35deb' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-8e433327-5a15-49d5-a26b-0d2f6af35deb' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-a2768064-31c5-4ce2-ac30-fa7dabbf7b64' class='xr-var-data-in' type='checkbox'><label for='data-a2768064-31c5-4ce2-ac30-fa7dabbf7b64' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>long_name</span></dt><dd>Longitude</dd><dt><span>standard_name</span></dt><dd>longitude</dd><dt><span>units</span></dt><dd>degrees_east</dd></dl></div><div class='xr-var-data'><pre>array([  1.,   3.,   5.,   7.,   9.,  11.,  13.,  15.,  17.,  19.,  21.,  23.,
+        25.,  27.,  29.,  31.,  33.,  35.,  37.,  39.,  41.,  43.,  45.,  47.,
+        49.,  51.,  53.,  55.,  57.,  59.,  61.,  63.,  65.,  67.,  69.,  71.,
+        73.,  75.,  77.,  79.,  81.,  83.,  85.,  87.,  89.,  91.,  93.,  95.,
+        97.,  99., 101., 103., 105., 107., 109., 111., 113., 115., 117., 119.,
+       121., 123., 125., 127., 129., 131., 133., 135., 137., 139., 141., 143.,
+       145., 147., 149., 151., 153., 155., 157., 159., 161., 163., 165., 167.,
+       169., 171., 173., 175., 177., 179., 181., 183., 185., 187., 189., 191.,
+       193., 195., 197., 199., 201., 203., 205., 207., 209., 211., 213., 215.,
+       217., 219., 221., 223., 225., 227., 229., 231., 233., 235., 237., 239.,
+       241., 243., 245., 247., 249., 251., 253., 255., 257., 259., 261., 263.,
+       265., 267., 269., 271., 273., 275., 277., 279., 281., 283., 285., 287.,
+       289., 291., 293., 295., 297., 299., 301., 303., 305., 307., 309., 311.,
+       313., 315., 317., 319., 321., 323., 325., 327., 329., 331., 333., 335.,
+       337., 339., 341., 343., 345., 347., 349., 351., 353., 355., 357., 359.],
+      dtype=float32)</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-0c083144-365b-482e-9ae4-00e62be85acc' class='xr-section-summary-in' type='checkbox' checked /><label for='section-0c083144-365b-482e-9ae4-00e62be85acc' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(1)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-198fd940-4132-4df4-9cce-67af5f44000c' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-198fd940-4132-4df4-9cce-67af5f44000c' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-1b4f5ae7-990f-4232-81cf-b6a3a0b8ee79' class='xr-all-data-in' type='checkbox'><label for='data-all-1b4f5ae7-990f-4232-81cf-b6a3a0b8ee79' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>tempanomaly</span></div><div class='xr-var-dims'>(lat, lon)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>1.407 1.407 1.407 ... 5.587 5.587</div><input id='attrs-ec892fa3-1212-4d84-8bbc-d4bb8642948a' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-ec892fa3-1212-4d84-8bbc-d4bb8642948a' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-df0b5789-d298-4d25-9bcc-9ea91793685b' class='xr-var-data-in' type='checkbox'><label for='data-df0b5789-d298-4d25-9bcc-9ea91793685b' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>cell_methods</span></dt><dd>time: mean</dd><dt><span>long_name</span></dt><dd>Surface temperature anomaly</dd><dt><span>units</span></dt><dd>K</dd></dl></div><div class='xr-var-data'><pre>array([[1.40701298, 1.40701298, 1.40701298, ..., 1.40701298, 1.40701298,
+        1.40701298],
+       [1.40701298, 1.40701298, 1.40701298, ..., 1.40701298, 1.40701298,
+        1.40701298],
+       [1.40701298, 1.40701298, 1.40701298, ..., 1.40701298, 1.40701298,
+        1.40701298],
        ...,
-       [&#x27;2021-09-01T00:00:00.000000000&#x27;, &#x27;2021-09-30T00:00:00.000000000&#x27;],
-       [&#x27;2021-10-01T00:00:00.000000000&#x27;, &#x27;2021-10-31T00:00:00.000000000&#x27;],
-       [&#x27;2021-11-01T00:00:00.000000000&#x27;, &#x27;2021-11-30T00:00:00.000000000&#x27;]],
-      shape=(2063, 2), dtype=&#x27;datetime64[ns]&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>air</span></div><div class='xr-var-dims'>(time, lat, lon)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>nan nan nan nan ... nan nan nan nan</div><input id='attrs-322f0d07-108e-40e9-a05f-3374417f2931' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-322f0d07-108e-40e9-a05f-3374417f2931' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-5370f6ec-a3bd-47a3-80b9-fffc8ffc3e5d' class='xr-var-data-in' type='checkbox'><label for='data-5370f6ec-a3bd-47a3-80b9-fffc8ffc3e5d' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>var_desc</span></dt><dd>Air Temperature</dd><dt><span>level_desc</span></dt><dd>Surface</dd><dt><span>statistic</span></dt><dd>Anomaly</dd><dt><span>parent_stat</span></dt><dd>Observation</dd><dt><span>valid_range</span></dt><dd>[-40.  40.]</dd><dt><span>units</span></dt><dd>degC</dd><dt><span>long_name</span></dt><dd>HADCRUT4: Median Surface Air Temperature Monthly Median Anomaly from 100 ensemble members</dd><dt><span>precision</span></dt><dd>2</dd><dt><span>cell_methods</span></dt><dd>time: anomaly (monthly from values)</dd><dt><span>standard_name</span></dt><dd>air_temperature_anomaly</dd><dt><span>actual_range</span></dt><dd>[-9.9692100e+36  2.0620308e+01]</dd><dt><span>dataset</span></dt><dd>HadCRUT4</dd><dt><span>_ChunkSizes</span></dt><dd>[ 1 36 72]</dd></dl></div><div class='xr-var-data'><pre>array([[[       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        ...,
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan]],
-
-       [[       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-...
-        [       nan,        nan,        nan, ..., 3.8943105 ,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan]],
-
-       [[       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        ...,
-        [       nan,        nan,        nan, ..., 1.2897325 ,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan],
-        [       nan,        nan,        nan, ...,        nan,
-                nan,        nan]]], shape=(2063, 36, 72), dtype=float32)</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-b34d5074-a979-4cfe-abb6-e8e332b91326' class='xr-section-summary-in' type='checkbox' /><label for='section-b34d5074-a979-4cfe-abb6-e8e332b91326' class='xr-section-summary' title='Expand/collapse section'>Attributes: <span>(10)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><dl class='xr-attrs'><dt><span>platform</span></dt><dd>Surface</dd><dt><span>title</span></dt><dd>HADCRUT4 Combined Air Temperature/SST Anomaly</dd><dt><span>history</span></dt><dd>Originally created at NOAA/ESRL PSD by CAS 04/2012 from files obtained at the Hadley Center</dd><dt><span>Conventions</span></dt><dd>CF-1.0</dd><dt><span>Comment</span></dt><dd>This dataset supersedes V3</dd><dt><span>Source</span></dt><dd>Obtained from http://hadobs.metoffice.com/
-Data is a collaboration of CRU and the Hadley Center</dd><dt><span>version</span></dt><dd>4.2.0</dd><dt><span>References</span></dt><dd>https://www.psl.noaa.gov/data/gridded/data.hadcrut4.html</dd><dt><span>dataset_title</span></dt><dd>HadCRUT4</dd><dt><span>DODS_EXTRA.Unlimited_Dimension</span></dt><dd>time</dd></dl></div></li></ul></div></div>
+       [5.58675319, 5.58675319, 5.58675319, ..., 5.58675319, 5.58675319,
+        5.58675319],
+       [5.58675319, 5.58675319, 5.58675319, ..., 5.58675319, 5.58675319,
+        5.58675319],
+       [5.58675319, 5.58675319, 5.58675319, ..., 5.58675319, 5.58675319,
+        5.58675319]], shape=(90, 180))</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-cfe8bbf4-c1d7-48fb-acd1-4f2d7902c03c' class='xr-section-summary-in' type='checkbox' checked /><label for='section-cfe8bbf4-c1d7-48fb-acd1-4f2d7902c03c' class='xr-section-summary' title='Expand/collapse section'>Attributes: <span>(5)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><dl class='xr-attrs'><dt><span>Conventions</span></dt><dd>CF-1.6</dd><dt><span>history</span></dt><dd>Created 2024-03-08 11:37:27 by SBBX_to_nc 2.0 - ILAND=1200, IOCEAN=NCDC/ER5, Base: 1951-1980</dd><dt><span>institution</span></dt><dd>NASA Goddard Institute for Space Studies</dd><dt><span>source</span></dt><dd>http://data.giss.nasa.gov/gistemp/</dd><dt><span>title</span></dt><dd>GISTEMP Surface Temperature Analysis</dd></dl></div></li></ul></div></div>
